@@ -1,6 +1,6 @@
 # Source or clinical content? 2-D projections of Finnish clinical text embeddings
 
-**CMT paper ID: TODO**
+CMT paper ID: 3
 
 AI in Health Technologies (ELEC-E8739) 2026, course project.
 Alexandra Dahlberg, Heidi Tarkiainen, Joonatan Syrjänen.
